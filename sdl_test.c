@@ -6,7 +6,7 @@
 #define HEIGHT 32
 #define SCALE  10
 
-int main(int argc, char *argv[]) {
+int main(const int argc, char *argv[]) {
     (void)argc; (void)argv;
 
     if (SDL_Init(SDL_INIT_VIDEO) != 0) {
@@ -17,8 +17,8 @@ int main(int argc, char *argv[]) {
     SDL_Window *window = SDL_CreateWindow(
         "emu", SDL_WINDOWPOS_CENTERED, SDL_WINDOWPOS_CENTERED,
         WIDTH * SCALE, HEIGHT * SCALE, 0);
-    SDL_Renderer *renderer = SDL_CreateRenderer(window, -1, SDL_RENDERER_ACCELERATED);
-    SDL_Texture *texture = SDL_CreateTexture(
+        SDL_Renderer *renderer = SDL_CreateRenderer(window, -1, SDL_RENDERER_ACCELERATED);
+        SDL_Texture *texture = SDL_CreateTexture(
         renderer, SDL_PIXELFORMAT_RGBA8888, SDL_TEXTUREACCESS_STREAMING,
         WIDTH, HEIGHT);
 
