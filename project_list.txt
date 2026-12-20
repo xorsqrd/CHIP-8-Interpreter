@@ -1,7 +1,0 @@
-TODO
------------
-
-* Finish Chapter 2 CSAPP
-
-* Write function that loads ROM file into memory[4096]
-
