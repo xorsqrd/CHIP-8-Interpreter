@@ -15,7 +15,8 @@ typedef struct {
     uint32_t    display[64 * 32];
 } Chip8;
 
-// Function declarations for initializing the chip, loading the ROM, and for the CPU cycle
+// Function declarations for initializing the chip, loading the ROM, 
+// and for the CPU cycle
 void chip8_init(Chip8 *c);
 int chip8_load_rom(Chip8 *c, const char *rom_path);
 void chip8_cycle(Chip8 *c);
